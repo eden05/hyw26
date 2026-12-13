@@ -281,3 +281,36 @@ span.psw {
     width: 100%;
   }
 }
+
+/* 모바일: 학생 사진 2단 구성 */
+@media screen and (max-width: 480px) {
+  .wrapper {
+    padding: 20px 10px;
+  }
+  .poster {
+    width: 100%;
+  }
+  .poster .itemBox {
+    width: calc(50% - 8px);
+    height: auto;
+    aspect-ratio: 200 / 266;
+    margin: 4px;
+  }
+  .text {
+    font-size: 16px;
+  }
+
+  /* 모바일: 모달창 화면 가득 채우기 (보라 배경 안 보이게) */
+  .modal {
+    padding-top: 0;
+  }
+  .modal-content {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    border: none;
+  }
+  .modal-content .con-container {
+    margin: 0;
+  }
+}
