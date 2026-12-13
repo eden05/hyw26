@@ -313,4 +313,10 @@ span.psw {
   .modal-content .con-container {
     margin: 0;
   }
+  .modal-top {
+    padding-top: 24px;
+  }
+  .close {
+    top: 12px;
+  }
 }
